@@ -8,11 +8,11 @@ body:
   hash: sha256:9dff49aaf652822b099698a14f16ef9aa02942d8f15ff6fd023e743715cfdc38
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第四末, id: KR6i0563_X_4b-juan-start, juan_n: 4b, jhead: 圓覺經類解卷第四末}
-  - {type: 其他, offset: 4667, content: 圓覺章, id: KR6i0563_X_4b-mulu-1, level: '2'}
-  - {type: 其他, offset: 9417, content: 流通分, id: KR6i0563_X_4b-mulu-2, level: '1'}
-  - {type: 其他, offset: 9492, content: 賢善首章, id: KR6i0563_X_4b-mulu-3, level: '2'}
+  - {type: 'cbeta:mulu', offset: 4667, content: 圓覺章, id: KR6i0563_X_4b-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9417, content: 流通分, id: KR6i0563_X_4b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9492, content: 賢善首章, id: KR6i0563_X_4b-mulu-3, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13096, content: 圓覺經類解卷第四末終, id: KR6i0563_X_4b-juan-end, juan_n: 4b, jhead: 圓覺經類解卷第四末終}
-  - {type: 序, offset: 13096, content: No. 252-B, id: KR6i0563_X_4b-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 13096, content: No. 252-B, id: KR6i0563_X_4b-mulu-4, level: '1', mulu_type: 序}
 metadata:
   title: 圓覺經類解
   edition:
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:fa275f5c42e0d0d22272a89306845a24d530dd4684919673787b4af2eac278ca
+hash: sha256:9122bb4e2322f4860f3b9d96256078e87f0f6c09df4387047caf5370c2e60004

@@ -8,7 +8,7 @@ body:
   hash: sha256:aed919705dd6201f601882eb70d727269f6530253dd397daacccda9150569f39
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第一末, id: KR6i0563_X_1b-juan-start, juan_n: 1b, jhead: 圓覺經類解卷第一末}
-  - {type: 其他, offset: 6280, content: 普賢章, id: KR6i0563_X_1b-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 6280, content: 普賢章, id: KR6i0563_X_1b-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10309, content: 圓覺經類解卷第一末, id: KR6i0563_X_1b-juan-end, juan_n: 1b, jhead: 圓覺經類解卷第一末}
 metadata:
   title: 圓覺經類解
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:1020310cabab39a8847e9a7010705e31b6f216967c6bab12e341c05c1eb94087
+hash: sha256:96b4f1651c056204e13ca6527c251e1b3b4d5f22aae26a2d2e1a5cfae1dcd6a2

@@ -8,13 +8,13 @@ body:
   hash: sha256:0d45e58627445cd2bd851b33fb408db73b3f8f11c0b0bed91e5a9444c06ccae6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第一本, id: KR6i0563_X_1a-juan-start, juan_n: 1a, jhead: 圓覺經類解卷第一本}
-  - {type: 序, offset: 0, content: 序, id: KR6i0563_X_1a-mulu-1, level: '1'}
-  - {type: 其他, offset: 124, content: 經題, id: KR6i0563_X_1a-mulu-2, level: '1'}
-  - {type: 其他, offset: 1265, content: 譯師, id: KR6i0563_X_1a-mulu-3, level: '1'}
-  - {type: 其他, offset: 1480, content: 疏主, id: KR6i0563_X_1a-mulu-4, level: '1'}
-  - {type: 其他, offset: 1712, content: 序分, id: KR6i0563_X_1a-mulu-5, level: '1'}
-  - {type: 其他, offset: 5445, content: 正宗分, id: KR6i0563_X_1a-mulu-6, level: '1'}
-  - {type: 其他, offset: 5445, content: 文殊章, id: KR6i0563_X_1a-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 序, id: KR6i0563_X_1a-mulu-1, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 124, content: 經題, id: KR6i0563_X_1a-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1265, content: 譯師, id: KR6i0563_X_1a-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1480, content: 疏主, id: KR6i0563_X_1a-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1712, content: 序分, id: KR6i0563_X_1a-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5445, content: 正宗分, id: KR6i0563_X_1a-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5445, content: 文殊章, id: KR6i0563_X_1a-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9062, content: 圓覺經類解卷第一本, id: KR6i0563_X_1a-juan-end, juan_n: 1a, jhead: 圓覺經類解卷第一本}
 metadata:
   title: 圓覺經類解
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:2a204d89b903c4f0dbda5c171b6ba4ba27ba7eee762d658f71dd52c9d9700e2c
+hash: sha256:a4ce1346a2c061e23557c5389a3df292606c0176b18138e71e178fadb224e8fd

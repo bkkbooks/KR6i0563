@@ -8,8 +8,8 @@ body:
   hash: sha256:2e3b6b64f81ad5a49cbf1574e69d41099eeab2d391fcae94620f24da9f442018
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第二本, id: KR6i0563_X_2a-juan-start, juan_n: 2a, jhead: 圓覺經類解卷第二本}
-  - {type: 其他, offset: 0, content: 普眼章, id: KR6i0563_X_2a-mulu-1, level: '2'}
-  - {type: 其他, offset: 10415, content: 金剛藏章, id: KR6i0563_X_2a-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 普眼章, id: KR6i0563_X_2a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10415, content: 金剛藏章, id: KR6i0563_X_2a-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12112, content: 圓覺經類解卷第二本, id: KR6i0563_X_2a-juan-end, juan_n: 2a, jhead: 圓覺經類解卷第二本}
 metadata:
   title: 圓覺經類解
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:e4d34517ff74a8c50abaead3d4b91a4752db598ac066ffcfb9ac4a0f66267e33
+hash: sha256:98de0926eeaf96fb22d9a68d8f0c54654a2f54fd2574f86df39e45f361511cf7

@@ -8,8 +8,8 @@ body:
   hash: sha256:284cd99a4538859b7cc8b00d47026167c1dc68b27a48f41cdd1bdbc16270833a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第三本, id: KR6i0563_X_3a-juan-start, juan_n: 3a, jhead: 圓覺經類解卷第三本}
-  - {type: 其他, offset: 0, content: 清淨慧章, id: KR6i0563_X_3a-mulu-1, level: '2'}
-  - {type: 其他, offset: 8145, content: 威德章, id: KR6i0563_X_3a-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 清淨慧章, id: KR6i0563_X_3a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8145, content: 威德章, id: KR6i0563_X_3a-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10025, content: 圓覺經類解卷第三本, id: KR6i0563_X_3a-juan-end, juan_n: 3a, jhead: 圓覺經類解卷第三本}
 metadata:
   title: 圓覺經類解
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:244a607ad8ce09efe829b834f8c71ca5bb8d5790a91f154428d657dc5f106c14
+hash: sha256:2ad6aece65ea83131df70ebfd5de715fc4b91aa359ac98ca5029e339128a32fd

@@ -8,7 +8,7 @@ body:
   hash: sha256:fb1d896b8d2e324dd6b7005099d18245d05e6978c8dfe2c253228d754fbd85f4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第三末, id: KR6i0563_X_3b-juan-start, juan_n: 3b, jhead: 圓覺經類解卷第三末}
-  - {type: 其他, offset: 4252, content: 辨音章, id: KR6i0563_X_3b-mulu-1, level: '2'}
+  - {type: 'cbeta:mulu', offset: 4252, content: 辨音章, id: KR6i0563_X_3b-mulu-1, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 9792, content: 圓覺經類解卷第三末, id: KR6i0563_X_3b-juan-end, juan_n: 3b, jhead: 圓覺經類解卷第三末}
 metadata:
   title: 圓覺經類解
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:3459c34b121e1909845f01a12938ce31056bf2da5eb883c5b7e9045a54049f1e
+hash: sha256:7be95bd6931a6a61f3c69cbbbbdda4d41ba80fe818ea54074d8b1bba2fa75f39

@@ -8,8 +8,8 @@ body:
   hash: sha256:285b6bae4beee0cc22f1439387734dcfb5551eb296565cc546661fae28a3cac3
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 圓覺經類解卷第四本, id: KR6i0563_X_4a-juan-start, juan_n: 4a, jhead: 圓覺經類解卷第四本}
-  - {type: 其他, offset: 0, content: 淨業章, id: KR6i0563_X_4a-mulu-1, level: '2'}
-  - {type: 其他, offset: 9344, content: 普覺章, id: KR6i0563_X_4a-mulu-2, level: '2'}
+  - {type: 'cbeta:mulu', offset: 0, content: 淨業章, id: KR6i0563_X_4a-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9344, content: 普覺章, id: KR6i0563_X_4a-mulu-2, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 12326, content: 圓覺經類解卷第四本, id: KR6i0563_X_4a-juan-end, juan_n: 4a, jhead: 圓覺經類解卷第四本}
 metadata:
   title: 圓覺經類解
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X10/X10n0252.xml
     old_id: X10n0252
-hash: sha256:9d052122d87429a2f0e95c863d7532d3d7748c78012c201bd589c8085af2beb1
+hash: sha256:a1f8115857a7b0fed4e1948052536c9d5873c0b8abd9fe1fb8e2d47149ef61b6
