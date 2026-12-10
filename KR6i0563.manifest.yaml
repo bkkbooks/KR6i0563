@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0563/v1
 canonical_location: https://kanripo.org/bkk/KR6i0563/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
 metadata:
   title: 圓覺經類解
   identifiers:
@@ -18,203 +18,472 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 卍續, label: 卍續, source_xml_id: wit.orig}
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
 assets:
   parts:
-  - {seq: 0, filename: KR6i0563_000.yaml, hash: 'sha256:3ec078e01cc710e0cfc85b696e4650f44f814ee7db9e1c5f3a5274f92e3e9729'}
-  - {seq: 2, filename: KR6i0563_002.yaml, hash: 'sha256:a4ce1346a2c061e23557c5389a3df292606c0176b18138e71e178fadb224e8fd'}
-  - {seq: 3, filename: KR6i0563_003.yaml, hash: 'sha256:96b4f1651c056204e13ca6527c251e1b3b4d5f22aae26a2d2e1a5cfae1dcd6a2'}
-  - {seq: 4, filename: KR6i0563_004.yaml, hash: 'sha256:98de0926eeaf96fb22d9a68d8f0c54654a2f54fd2574f86df39e45f361511cf7'}
-  - {seq: 5, filename: KR6i0563_005.yaml, hash: 'sha256:a4392c483d089cc4775aa1e6fda0b0eaeb8ac59d40bc8b26acf3b2e2f6f400fb'}
-  - {seq: 6, filename: KR6i0563_006.yaml, hash: 'sha256:2ad6aece65ea83131df70ebfd5de715fc4b91aa359ac98ca5029e339128a32fd'}
-  - {seq: 7, filename: KR6i0563_007.yaml, hash: 'sha256:7be95bd6931a6a61f3c69cbbbbdda4d41ba80fe818ea54074d8b1bba2fa75f39'}
-  - {seq: 8, filename: KR6i0563_008.yaml, hash: 'sha256:a1f8115857a7b0fed4e1948052536c9d5873c0b8abd9fe1fb8e2d47149ef61b6'}
-  - {seq: 9, filename: KR6i0563_009.yaml, hash: 'sha256:9122bb4e2322f4860f3b9d96256078e87f0f6c09df4387047caf5370c2e60004'}
+  - {seq: 0, filename: KR6i0563_000.yaml, hash: 'sha256:83d38a8fbfb6221ac4f000a83b111b6caf12b397058146b302013a7ebe0678fc'}
+  - {seq: 2, filename: KR6i0563_002.yaml, hash: 'sha256:45c49c9e6d9afa233f1212edc24cb98a20435aaff7198c2d7bbfb9805eb4ff47'}
+  - {seq: 3, filename: KR6i0563_003.yaml, hash: 'sha256:9eb957d62b72b4b8c37d787839585b9be01db21776c93de0546cc12f24ad89e7'}
+  - {seq: 4, filename: KR6i0563_004.yaml, hash: 'sha256:2dcaabc8fd86e5b9cb66455d587fb3e85500d477f890b8b6f674df9aea3f9474'}
+  - {seq: 5, filename: KR6i0563_005.yaml, hash: 'sha256:44ee171e9607c3ca6339c81e675dd1f275bda19d4bf1d0f5611d81aac571d789'}
+  - {seq: 6, filename: KR6i0563_006.yaml, hash: 'sha256:45f54a31a0d9be0b2d578f3ceb618c6d8c00f39f0be85ab253529bdcf21de357'}
+  - {seq: 7, filename: KR6i0563_007.yaml, hash: 'sha256:4b7533ce0ba12a3d62a7373144d645736397023369053dc74553448ba9a4eb2e'}
+  - {seq: 8, filename: KR6i0563_008.yaml, hash: 'sha256:c79093bccd6dcb3d0d863e3d562d8736c9905f65bbc42602fdbff84521385fec'}
+  - {seq: 9, filename: KR6i0563_009.yaml, hash: 'sha256:2696ba498d617754bfd1fe4ec7d9f6d3d560534e718cdbf0655770b36741243e'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6i0563_000.markers.yaml, hash: 'sha256:d4a5aa25e5b33f5dbbfe2833bf6432faf3148920d5f2887e80fd2cbe7bcd175b'}
-  - {seq: 2, role: markers, filename: assets/KR6i0563_002.markers.yaml, hash: 'sha256:84191593ceb7e520faf81bc1fdf28ac9b424ec1bb03c79b6aaf1c352dfa78794'}
-  - {seq: 3, role: markers, filename: assets/KR6i0563_003.markers.yaml, hash: 'sha256:da61030b2c65204ea3c27e5a3f68ea68f13094ac9c5c5bf44f93ca69ee91bcb6'}
-  - {seq: 4, role: markers, filename: assets/KR6i0563_004.markers.yaml, hash: 'sha256:b2332f0c9e566a807f9aa1f500898c812d2e40033f3f887d9b88981a0b785597'}
-  - {seq: 5, role: markers, filename: assets/KR6i0563_005.markers.yaml, hash: 'sha256:cf1291abf7398d518399692a3521a69125f4135c497418f24decc1a4c3515d4c'}
-  - {seq: 6, role: markers, filename: assets/KR6i0563_006.markers.yaml, hash: 'sha256:5cb475d9613af44f1bc738a68867025be0cba092d4fdbdea3cb587dfbb12a518'}
-  - {seq: 7, role: markers, filename: assets/KR6i0563_007.markers.yaml, hash: 'sha256:d63ed1a436f1da8fb241aae17b86c198d0f72b85d1eb2eb9d59d3e958cadfa45'}
-  - {seq: 8, role: markers, filename: assets/KR6i0563_008.markers.yaml, hash: 'sha256:8a97e8e87074d7b4c4d187f1ec3567bd8f692a52a683157b3c74fb40246be765'}
-  - {seq: 9, role: markers, filename: assets/KR6i0563_009.markers.yaml, hash: 'sha256:33c395c0b6e51c5937210ad24a10ffd3378135d77262b3a8634e1ad719284998'}
+  - {seq: 0, role: markers, filename: assets/KR6i0563_000.markers.yaml, hash: 'sha256:bfa523dba4a4e58ae680abac3143c4ce343ba5f56a547ccfcf26062422b677c3'}
+  - {seq: 2, role: markers, filename: assets/KR6i0563_002.markers.yaml, hash: 'sha256:db8d045cffe0d31616942f216c184c3b3d4d161894fc16107699563d1ab1f1b0'}
+  - {seq: 3, role: markers, filename: assets/KR6i0563_003.markers.yaml, hash: 'sha256:f5deb550344b3fd690f8a41a1d65830e080cc9b1e0510bddd788e0a9c299f2b4'}
+  - {seq: 4, role: markers, filename: assets/KR6i0563_004.markers.yaml, hash: 'sha256:44b0c2d43339468c520db3b46b37a52a17c894decd87efc5d3a706f5eaf41075'}
+  - {seq: 5, role: markers, filename: assets/KR6i0563_005.markers.yaml, hash: 'sha256:b2998686016db1fee2e9c2ae5f16a8ba9a8cce1efe1f1f9222b4f55f57c2c2c6'}
+  - {seq: 6, role: markers, filename: assets/KR6i0563_006.markers.yaml, hash: 'sha256:e7311e8e3291788c12fefa0cc620effadda2cf7aa9bdbc22b7286658f56373ef'}
+  - {seq: 7, role: markers, filename: assets/KR6i0563_007.markers.yaml, hash: 'sha256:818707d4a24dafdb00f64f8f21c4c4bc578982376a60ef26ad6448be3fff99ed'}
+  - {seq: 8, role: markers, filename: assets/KR6i0563_008.markers.yaml, hash: 'sha256:26d44cbe2dadd5a24578e935d5c70d9206e1c11edc4d11e5b8bc9b55845ff32c'}
+  - {seq: 9, role: markers, filename: assets/KR6i0563_009.markers.yaml, hash: 'sha256:f02812ec52d4f7fa5ba6685c3601ae682ade283c795e7e68384581073496144e'}
 table_of_contents:
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-1, span: [front, 0, 0]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
   label: No. 252-A 用圭峰圓覺修證義十二章頌分各成一頌
   type: mulu
   level: 1
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-2, span: [front, 22, 22]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-2
+    span:
+    - front
+    - 22
+    - 22
   label: 序分說儀
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-3, span: [front, 82, 82]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-3
+    span:
+    - front
+    - 82
+    - 82
   label: 頌文殊章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-4, span: [front, 142, 142]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-4
+    span:
+    - front
+    - 142
+    - 142
   label: 頌普賢章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-5, span: [front, 202, 202]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-5
+    span:
+    - front
+    - 202
+    - 202
   label: 頌普眼章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-6, span: [front, 262, 262]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-6
+    span:
+    - front
+    - 262
+    - 262
   label: 頌金剛藏章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-7, span: [front, 323, 323]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-7
+    span:
+    - front
+    - 323
+    - 323
   label: 頌彌勒章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-8, span: [front, 383, 383]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-8
+    span:
+    - front
+    - 383
+    - 383
   label: 頌淨慧章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-9, span: [front, 443, 443]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-9
+    span:
+    - front
+    - 443
+    - 443
   label: 頌威德章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-10, span: [front, 503, 503]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-10
+    span:
+    - front
+    - 503
+    - 503
   label: 頌辨音章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-11, span: [front, 563, 563]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-11
+    span:
+    - front
+    - 563
+    - 563
   label: 頌淨業章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-12, span: [front, 624, 624]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-12
+    span:
+    - front
+    - 624
+    - 624
   label: 頌普覺章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-13, span: [front, 684, 684]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-13
+    span:
+    - front
+    - 684
+    - 684
   label: 頌圓覺章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-14, span: [front, 744, 744]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-14
+    span:
+    - front
+    - 744
+    - 744
   label: 頌賢善首章
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-15, span: [front, 804, 804]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-15
+    span:
+    - front
+    - 804
+    - 804
   label: 頌判攝
   type: mulu
   level: 2
-- ref: {seq: 0, marker_id: KR6i0563_X_000-mulu-16, span: [front, 863, 863]}
+- ref:
+    seq: 0
+    marker_id: KR6i0563_X_000-mulu-16
+    span:
+    - front
+    - 863
+    - 863
   label: 十二章來意
   type: mulu
   level: 2
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-juan-start, span: [body, 0, 9062]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-juan-start
+    span:
+    - body
+    - 0
+    - 9062
   label: 圓覺經類解卷第一本
   type: juan
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-1, span: [body, 0, 0]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
   label: 序
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-2, span: [body, 124, 124]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-2
+    span:
+    - body
+    - 124
+    - 124
   label: 經題
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-3, span: [body, 1265, 1265]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-3
+    span:
+    - body
+    - 1265
+    - 1265
   label: 譯師
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-4, span: [body, 1480, 1480]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-4
+    span:
+    - body
+    - 1480
+    - 1480
   label: 疏主
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-5, span: [body, 1712, 1712]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-5
+    span:
+    - body
+    - 1712
+    - 1712
   label: 序分
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-6, span: [body, 5445, 5445]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-6
+    span:
+    - body
+    - 5445
+    - 5445
   label: 正宗分
   type: mulu
   level: 1
-- ref: {seq: 2, marker_id: KR6i0563_X_1a-mulu-7, span: [body, 5445, 5445]}
+- ref:
+    seq: 2
+    marker_id: KR6i0563_X_1a-mulu-7
+    span:
+    - body
+    - 5445
+    - 5445
   label: 文殊章
   type: mulu
   level: 2
-- ref: {seq: 3, marker_id: KR6i0563_X_1b-juan-start, span: [body, 0, 10309]}
+- ref:
+    seq: 3
+    marker_id: KR6i0563_X_1b-juan-start
+    span:
+    - body
+    - 0
+    - 10309
   label: 圓覺經類解卷第一末
   type: juan
   level: 1
-- ref: {seq: 3, marker_id: KR6i0563_X_1b-mulu-1, span: [body, 6280, 6280]}
+- ref:
+    seq: 3
+    marker_id: KR6i0563_X_1b-mulu-1
+    span:
+    - body
+    - 6280
+    - 6280
   label: 普賢章
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6i0563_X_2a-juan-start, span: [body, 0, 12112]}
+- ref:
+    seq: 4
+    marker_id: KR6i0563_X_2a-juan-start
+    span:
+    - body
+    - 0
+    - 12112
   label: 圓覺經類解卷第二本
   type: juan
   level: 1
-- ref: {seq: 4, marker_id: KR6i0563_X_2a-mulu-1, span: [body, 0, 0]}
+- ref:
+    seq: 4
+    marker_id: KR6i0563_X_2a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
   label: 普眼章
   type: mulu
   level: 2
-- ref: {seq: 4, marker_id: KR6i0563_X_2a-mulu-2, span: [body, 10415, 10415]}
+- ref:
+    seq: 4
+    marker_id: KR6i0563_X_2a-mulu-2
+    span:
+    - body
+    - 10415
+    - 10415
   label: 金剛藏章
   type: mulu
   level: 2
-- ref: {seq: 5, marker_id: KR6i0563_X_2b-juan-start, span: [body, 0, 11808]}
+- ref:
+    seq: 5
+    marker_id: KR6i0563_X_2b-juan-start
+    span:
+    - body
+    - 0
+    - 11808
   label: 圓覺經類解卷第二末
   type: juan
   level: 1
-- ref: {seq: 5, marker_id: KR6i0563_X_2b-mulu-1, span: [body, 4526, 4526]}
+- ref:
+    seq: 5
+    marker_id: KR6i0563_X_2b-mulu-1
+    span:
+    - body
+    - 4526
+    - 4526
   label: 彌勒章
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6i0563_X_3a-juan-start, span: [body, 0, 10025]}
+- ref:
+    seq: 6
+    marker_id: KR6i0563_X_3a-juan-start
+    span:
+    - body
+    - 0
+    - 10025
   label: 圓覺經類解卷第三本
   type: juan
   level: 1
-- ref: {seq: 6, marker_id: KR6i0563_X_3a-mulu-1, span: [body, 0, 0]}
+- ref:
+    seq: 6
+    marker_id: KR6i0563_X_3a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
   label: 清淨慧章
   type: mulu
   level: 2
-- ref: {seq: 6, marker_id: KR6i0563_X_3a-mulu-2, span: [body, 8145, 8145]}
+- ref:
+    seq: 6
+    marker_id: KR6i0563_X_3a-mulu-2
+    span:
+    - body
+    - 8145
+    - 8145
   label: 威德章
   type: mulu
   level: 2
-- ref: {seq: 7, marker_id: KR6i0563_X_3b-juan-start, span: [body, 0, 9792]}
+- ref:
+    seq: 7
+    marker_id: KR6i0563_X_3b-juan-start
+    span:
+    - body
+    - 0
+    - 9792
   label: 圓覺經類解卷第三末
   type: juan
   level: 1
-- ref: {seq: 7, marker_id: KR6i0563_X_3b-mulu-1, span: [body, 4252, 4252]}
+- ref:
+    seq: 7
+    marker_id: KR6i0563_X_3b-mulu-1
+    span:
+    - body
+    - 4252
+    - 4252
   label: 辨音章
   type: mulu
   level: 2
-- ref: {seq: 8, marker_id: KR6i0563_X_4a-juan-start, span: [body, 0, 12326]}
+- ref:
+    seq: 8
+    marker_id: KR6i0563_X_4a-juan-start
+    span:
+    - body
+    - 0
+    - 12326
   label: 圓覺經類解卷第四本
   type: juan
   level: 1
-- ref: {seq: 8, marker_id: KR6i0563_X_4a-mulu-1, span: [body, 0, 0]}
+- ref:
+    seq: 8
+    marker_id: KR6i0563_X_4a-mulu-1
+    span:
+    - body
+    - 0
+    - 0
   label: 淨業章
   type: mulu
   level: 2
-- ref: {seq: 8, marker_id: KR6i0563_X_4a-mulu-2, span: [body, 9344, 9344]}
+- ref:
+    seq: 8
+    marker_id: KR6i0563_X_4a-mulu-2
+    span:
+    - body
+    - 9344
+    - 9344
   label: 普覺章
   type: mulu
   level: 2
-- ref: {seq: 9, marker_id: KR6i0563_X_4b-juan-start, span: [body, 0, 13332]}
+- ref:
+    seq: 9
+    marker_id: KR6i0563_X_4b-juan-start
+    span:
+    - body
+    - 0
+    - 13332
   label: 圓覺經類解卷第四末
   type: juan
   level: 1
-- ref: {seq: 9, marker_id: KR6i0563_X_4b-mulu-1, span: [body, 4667, 4667]}
+- ref:
+    seq: 9
+    marker_id: KR6i0563_X_4b-mulu-1
+    span:
+    - body
+    - 4667
+    - 4667
   label: 圓覺章
   type: mulu
   level: 2
-- ref: {seq: 9, marker_id: KR6i0563_X_4b-mulu-2, span: [body, 9417, 9417]}
+- ref:
+    seq: 9
+    marker_id: KR6i0563_X_4b-mulu-2
+    span:
+    - body
+    - 9417
+    - 9417
   label: 流通分
   type: mulu
   level: 1
-- ref: {seq: 9, marker_id: KR6i0563_X_4b-mulu-3, span: [body, 9492, 9492]}
+- ref:
+    seq: 9
+    marker_id: KR6i0563_X_4b-mulu-3
+    span:
+    - body
+    - 9492
+    - 9492
   label: 賢善首章
   type: mulu
   level: 2
-- ref: {seq: 9, marker_id: KR6i0563_X_4b-mulu-4, span: [body, 13096, 13096]}
+- ref:
+    seq: 9
+    marker_id: KR6i0563_X_4b-mulu-4
+    span:
+    - body
+    - 13096
+    - 13096
   label: No. 252-B
   type: mulu
   level: 1
-hash: sha256:829a29d3867769d5d19beb6423d9fac15e1f4b0d2b37b13d66d0e78ae04d61fd
+hash: sha256:3b4a8d3b624be95b6ae07126fb64a4e83c22d6f70c028dc9e37018946c54d086
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:7d600940f94de503e3132521405fc8529094b42713edc85acf5913f3e12be769
